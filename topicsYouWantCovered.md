@@ -28,4 +28,11 @@ Please feel free to add anything on this page, including notes/discussion, votes
 - Content loading/management/pipeline
   - 3D
   - ??
+- Integrating wierd peripherals
+  - Oculus
+  - Kinect
+  - Playstation Move
+  - LeapMotion
+  - Coffin
+
 
