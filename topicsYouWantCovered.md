@@ -12,7 +12,7 @@ Please feel free to add anything on this page, including notes/discussion, votes
 - Scene Graphs
 - Networking
 - Marking Criteria
--AI Techniques(example maybe?)
+- AI Techniques(example maybe?)
 - Local Networking
 - Inverse Kinematics
 - Decision making
