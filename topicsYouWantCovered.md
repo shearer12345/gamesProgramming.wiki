@@ -14,4 +14,5 @@ Please feel free to add anything on this page, including notes/discussion, votes
 - Marking Criteria
 -AI Techniques(example maybe?)
 - Local Networking
+- Inverse Kinematics
 - Decision making
