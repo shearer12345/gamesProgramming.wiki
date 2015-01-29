@@ -12,5 +12,4 @@ Please feel free to add anything on this page, including notes/discussion, votes
 - Scene Graphs
 - Networking
 - Marking Criterion
--AI Techniques
-- Decision making
+- AI Techniques
