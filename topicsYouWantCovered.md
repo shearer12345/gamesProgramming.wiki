@@ -6,7 +6,6 @@ Please feel free to add anything on this page, including notes/discussion, votes
 
 ##Topic Category
 
-- Example Topic
 - Unreal 4
 - Premake
 - PhysX
@@ -14,3 +13,4 @@ Please feel free to add anything on this page, including notes/discussion, votes
 - Networking
 - Marking Criterion
 -AI Techniques
+- Decision making
