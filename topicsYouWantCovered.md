@@ -6,7 +6,7 @@ Please feel free to add anything on this page, including notes/discussion, votes
 
 ##Topic Category
 
-- example topic
+- Example topic
 - Premake
 - PhysX
 - Scene Graphs
