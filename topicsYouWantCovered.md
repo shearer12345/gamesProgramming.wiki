@@ -6,14 +6,26 @@ Please feel free to add anything on this page, including notes/discussion, votes
 
 ##Topic Category
 
-- Unreal 4
-- Premake
-- PhysX
+- Unreal 4 - how to setup, a helloWorld, a hello3DScene
+- Premake - workshops
+- PhysX (physics module next ear)
+- Simple Physics
 - Scene Graphs
-- Networking
-- Marking Criteria
-- AI Techniques(example maybe?)
-- Local Networking
-- Inverse Kinematics
-- 3D Pipe lines/3DS max 
-- Decision making
+- Networking - Local Networking - UDP vs TCP, message packing, ...
+- Marking Criteria - tech features set and met
+- AI Techniques - pathfinding, Decision making, (you have an AI module) 
+- Skeletal Animation
+  - Forward Kinematics
+  - Inverse Kinematics - do something, C++?
+  - Morph targets?
+- Bill-boarding
+- Particle effects
+- Environmental damage
+  - decals
+  - destructive environments
+    - 2D focused (e.g. lemmings)
+- Audio loading, playing, spatialisation
+- Content loading/management/pipeline
+  - 3D
+  - ??
+
