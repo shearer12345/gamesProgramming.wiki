@@ -15,4 +15,6 @@ Please feel free to add anything on this page, including notes/discussion, votes
 - AI Techniques(example maybe?)
 - Local Networking
 - Inverse Kinematics
+- 3D Pipe lines/3DS max oddels
+- time travel
 - Decision making
