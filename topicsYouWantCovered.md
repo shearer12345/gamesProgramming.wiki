@@ -12,6 +12,6 @@ Please feel free to add anything on this page, including notes/discussion, votes
 - Scene Graphs
 - Networking
 - Marking Criteria
-- AI Techniques
+-AI Techniques(example maybe?)
 - Local Networking
 - Decision making
