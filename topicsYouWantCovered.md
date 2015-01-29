@@ -2,7 +2,7 @@ This page is to collect topics that you would find useful to be covered in lectu
   - to support your game programming for your assignment
   - because you are interested in how a technique works
 
-Please feel free to add anything on this page, including notes/discussion.
+Please feel free to add anything on this page, including notes/discussion, votes etc. You'll just need a github login.
 
 ##Topic Category
 
