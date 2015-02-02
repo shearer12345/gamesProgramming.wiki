@@ -13,7 +13,7 @@ Please feel free to add anything on this page, including notes/discussion, votes
 - Scene Graphs
 - Networking - Local Networking - UDP vs TCP, message packing, ...
 - Marking Criteria - tech features set and met
-- AI Techniques - pathfinding, Decision making, (you have an AI module) 
+- AI Techniques - pathfinding, Decision making, (you have an AI module) , state machines, reynolds boids
 - Skeletal Animation
   - Forward Kinematics
   - Inverse Kinematics - do something, C++?
