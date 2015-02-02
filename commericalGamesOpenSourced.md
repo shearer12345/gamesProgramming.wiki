@@ -1,0 +1,1 @@
+Richard Mitton discusses a number of commercial games which have been released as open source, and provides a bunch of use links to their source, and some code review of them - http://www.codersnotes.com/notes/the-man-behind-the-curtain
