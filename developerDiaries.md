@@ -8,4 +8,6 @@ Liam Kirby - http://liamdkinspace.tumblr.com/
 
 Barnaby Smith - http://www.smudgegames.com/#!devdiary/cq7m
 
+Michael Kopp-Jones - [http://blog.dingdev.co.uk/](http://blog.dingdev.co.uk/)
+
 
